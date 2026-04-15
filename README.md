@@ -1,5 +1,7 @@
 # AI at the Edge of Disaster: A Technical Case for Cautious Optimism
 
+> ⚠️ This is a technical writing sample exploring AI systems in disaster management, focusing on real-world failure modes and system reliability.
+
 *A writing sample / research note by Disha Rathore*
 *CS student | Systems & ML | [portfolio](https://portfolio-website-hs3m.vercel.app)*
 
